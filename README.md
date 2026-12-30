@@ -15,3 +15,4 @@ Oyunların kurulum dosyaları. Oyun içindeki **Güncelle** düğmesi buradan in
 - [Minik Usta (araç yapma) — en son sürüm](https://raw.githubusercontent.com/evozz/APKS/main/MinikUsta/MinikUsta.apk)
 - [Yeni Havalimanı — en son sürüm](https://raw.githubusercontent.com/evozz/APKS/main/YeniHavalimani/YeniHavalimani.apk)
 - [Max ile İngilizce — en son sürüm](https://raw.githubusercontent.com/evozz/APKS/main/Ingilizce/Ingilizce.apk)
+- [Maya ve Demir — en son sürüm](https://raw.githubusercontent.com/evozz/APKS/main/MayaDemir/MayaDemir.apk)
